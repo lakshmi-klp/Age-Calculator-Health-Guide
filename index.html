@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator & Health Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Age Calculator & Health Guide✨</h1>
+
+        <div class="input-group">
+            <label for="birthdate">Enter Your Birthdate 🎂</label>
+            <input type="date" id="birthdate" required>
+        </div>
+
+         
+        <div class="input-group">
+            <label for="language">Choose Language 🌐</label>
+            <select id="language">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="both">Both</option>
+            </select>
+        </div>
+
+        <button id="calculateButton">Calculate Age & Get Health Tips 🩺</button>
+
+        <div id="result" class="hidden">
+            <h2 id="age">Your Age: </h2>
+            <h3 id="category">Age Category: </h3>
+
+            <div class="card food-card">
+                <h4>Food Guidance 🍎</h4>
+                <div class="lang-both">
+                    <div id="food-en-container" class="lang-column">
+                        <ul id="food-en"></ul>
+                    </div>
+                    <div id="food-te-container" class="lang-column hidden">
+                        <ul id="food-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card yoga-card">
+                <h4>Yoga Recommendations 🧘</h4>
+                <div class="lang-both">
+                    <div id="yoga-en-container" class="lang-column">
+                        <ul id="yoga-en"></ul>
+                    </div>
+                    <div id="yoga-te-container" class="lang-column hidden">
+                        <ul id="yoga-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card workout-card">
+                <h4>Workout Plan 🏋️</h4>
+                <div class="lang-both">
+                    <div id="workout-en-container" class="lang-column">
+                        <ul id="workout-en"></ul>
+                    </div>
+                    <div id="workout-te-container" class="lang-column hidden">
+                        <ul id="workout-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card water-card">
+                <h4>Water Intake 💧</h4>
+                <div class="lang-both">
+                    <div id="water-en-container" class="lang-column">
+                        <ul id="water-en"></ul>
+                    </div>
+                    <div id="water-te-container" class="lang-column hidden">
+                        <ul id="water-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card sleep-card">
+                <h4>Sleep Requirements 😴</h4>
+                <div class="lang-both">
+                    <div id="sleep-en-container" class="lang-column">
+                        <ul id="sleep-en"></ul>
+                    </div>
+                    <div id="sleep-te-container" class="lang-column hidden">
+                        <ul id="sleep-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card nutrients-card">
+                <h4>Nutrient Needs 🥗</h4>
+                <div class="lang-both">
+                    <div id="nutrients-en-container" class="lang-column">
+                        <ul id="nutrients-en"></ul>
+                    </div>
+                    <div id="nutrients-te-container" class="lang-column hidden">
+                        <ul id="nutrients-te"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card disadvantages-card">
+                <h4>Risks of Overdoing ⚠️</h4>
+                <div class="lang-both">
+                    <div id="disadvantages-en-container" class="lang-column">
+                        <ul id="disadvantages-en"></ul>
+                    </div>
+                    <div id="disadvantages-te-container" class="lang-column hidden">
+                        <ul id="disadvantages-te"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+
+    <script src="script.js"></script>
+   
+</body>
+</html>

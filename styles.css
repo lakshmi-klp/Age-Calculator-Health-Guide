@@ -1,0 +1,229 @@
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+
+    background-color: hsla(200, 40%, 30%, 0.4);
+    background-image:   
+      url('bg1.jpg'), 
+      url('bg1.png'),
+      url('bg1.png'),
+      url('bg1.png'),
+      url('bg1.png');
+    background-repeat: repeat-x;
+    background-position: 
+      0 20%,
+      0 100%,
+      0 50%,
+      0 100%,
+      0 0;
+    background-size: 
+      2500px,
+      800px,
+      500px 200px,
+      1000px,
+      400px 260px;
+    animation: para 50s infinite linear;
+}
+@keyframes para {
+  100% {
+    background-position: 
+      -5000px 20%,
+      -800px 95%,
+      500px 50%,
+      1000px 100%,
+      400px 0;
+  }
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.8); 
+    backdrop-filter: blur(1px); 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(224, 19, 19, 0.875);
+    width: 100%;
+    max-width: 1000px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* === FADE-IN ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+h1 {
+    color: #0c17a5;
+    text-align: center;
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+
+.emoji {
+    font-size: 1.2em;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: #090909;
+    font-size:x-large;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.5em;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #12bfeb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+button:hover {
+    background-color: #48ea1a;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+#result h2,
+#result h3 {
+    text-align: center;
+    color: #080808;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    font-variant: initial;
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgb(226, 12, 12);
+    animation: slideIn 0.5s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.food-card {
+    background-color: #ecf5b7;
+}
+
+.yoga-card {
+    background-color: #eea8d4;
+    animation-delay: 0.1s;
+}
+
+.workout-card {
+    background-color: #a2e0ed;
+    animation-delay: 0.2s;
+}
+
+.water-card {
+    background-color: #f9a7d6;
+    animation-delay: 0.3s;
+}
+
+.sleep-card {
+    background-color: #b4f1ca;
+    animation-delay: 0.4s;
+}
+
+.nutrients-card {
+    background-color: #f5c5ee;
+    animation-delay: 0.5s;
+}
+
+.disadvantages-card {
+    background-color: #d9dca6;
+    animation-delay: 0.6s;
+}
+
+.card h4 {
+    margin: 0 0 10px;
+    color: #0c0c0b;
+    font-style: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+   
+}
+
+.lang-both {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lang-column {
+    width: 48%;
+}
+
+ul {
+    padding-left: 20px;
+    margin: 0;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: #070706;
+}
+
+li {
+    margin-bottom: 5px;
+    color: #111010;
+     font-family: 'Times New Roman', Times, serif;
+}
+#backButton {
+    margin-top: 20px;
+    background-color: #f06292;
+}
+
+#backButton:hover {
+    background-color: #ec407a;
+}
